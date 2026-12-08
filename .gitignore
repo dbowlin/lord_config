@@ -1,0 +1,22 @@
+# Binaries
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.obj
+*.o
+*.lib
+*.exp
+
+# Build / IDE
+.vs/
+.vscode/
+*.user
+*.suo
+*.ncb
+*.aps
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
